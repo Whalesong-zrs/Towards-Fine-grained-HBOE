@@ -71,7 +71,7 @@ Download the checkpoints and put them in correct paths.
 ```bash
 pretrained ckpt: 
 pretrained_models/pretrained_hrnet.pth
-pretrained_models/pretrained_oeformer.pth
+pretrained_models/pretrained_oeformer.pth # Branches overlapping with HRFormer are first initialized with HRFormer weights.
 
 trained ckpt:
 checkpoints/hrnet_head.pth
